@@ -1,438 +1,270 @@
-print("^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^")
-print("           QUESTION NO. 1 ONLINE FOOD DELIVERY SYSTEM                ")
-print("vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv")
-print("")
-foods = ["Burger", "Pizza", "Fries", "Broast", "Sandwich"]
-print("First food item")
-print(foods[0])
-print("")
-print("Last food item using negative indexing")
-print(foods[-1])
-print("")
-print("Replacing Fries with Pasta")
-foods[2] = "Pasta"
-print(foods)
-print("")
-print("Adding Zinger at the end")
-foods.append("Zinger")
-print(foods)
-print("")
-print("Insert Shawarma at index 2")
-foods.insert(2,"Shawarma")
-print(foods)
-print("")
-print("Removing Pizza")
-foods.remove("Pizza")
-print("")
-print("Remove last item using pop()")
-foods.pop(-1)
-print("")
-print("Total items using len()")
-lenght = len(foods)
-print(lenght)
-print("")
-print("First 3 items")
-print(foods[0:3])
-print("")
-print("Last 2 items using negative slicing")
-print(foods[-2:])
-print("")
-print("Reversed list")
-foods.reverse()
-print("foods")
-print("")
-print("Sort list")
-foods.sort()
-print(foods)
-print("")
-print("Final updated list")
-print(foods)
-print("")
-print("^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^")
-print("             QUESTION NO.2 STUDENT ATTENDANCE MANAGEMENT             ")
-print("vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv")
-print("")
-students = ["Ali", "Sara", "Ahmed", "Zoha Khan", "Hira"]
-
-print("Second student")
-print(students[1])
-print("")
-print("Last student using negative indexing")
-print(students[-1])
-print("")
-print("Change Ahmed into Hamza")  
-students[2] = "Hamza"
-print("")
-print("Adding Fatima in the list")
-students.append("Fatima")
-print(students)
-print("")
-print("Insert Ayesha at index 1")
-students.insert(1,"Ayesha")
-print("")
-print("Remove Sara")
-students.remove("Sara")
-print("students")
-print("")
-print("Remove student at index 3 using pop()  ")
-students.pop(3)
-print(students)
-print("")
-print("Total students")
-lenght = len(students)
-print(lenght)
-print("")
-print("Students from index 1 to 4")
-print(students[1:5])
-print("")
-print("Reverse list")
-students.reverse()
-print(students)
-print("")
-print("Final list")
-print(students)
-print("")
-print("^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^")
-print("              QUESTION NO. 3 MOBILE PRICES ANALYSIS                  ")
-print("vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv")
+print("---------------------------------------------------------------------")
+print("           QUESTION NO.1   STUDENT PROFILE SYSTEM                 ")
+print("---------------------------------------------------------------------")
+print()
+student = {
+    "name": "Zaviyan",
+    "age": 28,
+    "city": "Busan",
+    "hobbies": "Riding,Cooking,",
+    "skills": "Coding,AI Prompting,Graphic Designing"
+}
+print("Student's Name : ",student["name"])
+print("Student's Hobby : ",student["hobbies"][0:6])
+print("Student's Skills : ",student["skills"])
+print()
+print("---------------------------------------------------------------------")
+print("             QUESTION NO.2   STUDENT MARK SYSTEM                  ")
+print("---------------------------------------------------------------------")
 print("")
 
-prices = [45000, 120000, 30000, 85000, 60000]
+marks = {
+    "subjects": {
+        "math": 98,
+        "english": 50,
+        "science": 60,
+        "computer": 80,
+    }
+}
 
-print("Highest price after sorting")
-prices.sort()
-print(prices[-1])
-print()
-print("Lowest price")
-print(prices[0])
-print("")
-print("Sort prices in ascending order")
-print(prices)
-print("")
-print("Sort prices in descending order")
-prices.sort(reverse=True)
-print(prices)
-print("")
-print("Add new mobile price")
-prices.append("40000")
-print()
-print("Remove one price using remove()")
-prices.remove("40000")
-print(prices)
-print()
-print("Remove last price using pop()")
-prices.pop(-1)
-print(prices)
-print("")
-print("First 3 prices")
-print(prices[0:4])
-print("")
-print("Last 2 prices")
-print(prices[-2:])
-print()
-print("Total number of prices")
-lenght = len(prices)
-print(lenght)
-print("")
-print("^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^")
-print("              QUESTION NO. 4 CRICKET TEAM MANAGEMENT                 ")
-print("VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV")
-print()
+print("Math Marks :", marks["subjects"]["math"])
+print("English Marks :", marks["subjects"]["english"])
+print("Science Marks :", marks["subjects"]["science"])
+print("Computer Marks :", marks["subjects"]["computer"])
 
-players = ["Babar", "Rizwan", "Shaheen", "Naseem", "Shadab"]
+total_marks = sum(marks["subjects"].values())
+print("Total Marks :", total_marks)
 
-print("Captain name using indexing")
-print(players[0])
-print()
-print("Last player using negative indexing")
-print(players[-1])
-print()
-print("Replace Shadab with Imad")
-players[-1] = "Imad"
-print(players)
-print()
-print("Add one new player")
-players.append("Saim")
-print(players)
-print()
-print("Insert one player at index 2")
-players.insert(2,"Zaviyan")
-print(players)
-print()
-print("Remove Naseem")
-players.remove("Naseem")
-print(players)
-print()
-print("First 4 players")
-print(players[0:4])
-print()
-print("Last 3 players")
-print(players[-3:])
-print()
-print("Reverse team list")
-players.reverse()
-print(players)
-print("")
-print("Final squad")
-print(players)
-print()
-print("^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^")
-print("                 QUESTION NO. 5 SHOPPING CART SYSTEM                 ")
-print("vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv")
-print()
+average_marks = total_marks / len(marks["subjects"])
+print("Average Marks :", average_marks)
 
-cart = ["Shoes", "Watch", "Bag", "Laptop", "Bottle"]
-
-print("First cart item")
-print(cart[0])
-print("")
-print("Last item")
-print(cart[-1])
 print()
-print("Replace Bottle with Headphones")
-cart[-1] = "Headphones"
-print(cart)
-print()
-print("Add Keyboard")
-cart.append("Keyboard")
-print(cart)
-print("")
-print("Insert Mouse at index 1")
-cart.insert(1,"Mouse")
-print(cart)
-print()
-print("Remove Bag")
-cart.remove("Bag")
-print(cart)
-print()
-print("Remove last item using pop()")
-cart.pop(-1)
-print(cart)
-print("Total cart items")
-lenght = len(cart)
-print(lenght)
-print()
-print("Middle 3 items")
-print(cart[1:4])
-print()
-print("Reverse list")
-cart.reverse()
-print(cart)
-print()
-print("Updated cart")
-print(cart)
-print()
-print("^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^")
-print("              QUESTION NO. 6 EMPLOYEE SALARY RECORDS                 ")
-print("vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv")
-print()
-
-salaries = [25000, 40000, 70000, 55000, 90000]
-
-print("Highest salary")
-salaries.sort()
-print(salaries[-1])
-print()
-print("Lowest salary")
-print(salaries[0])
-print()
-print("Sort salaries in ascending order")
-print(salaries)
-print()
-print("Sort salaries in descending order")
-salaries.sort(reverse=True)
-print(salaries)
-print()
-print("Add one more salary")
-salaries.append("100000")
-print(salaries)
-print("")
-print("Remove one salary")
-salaries.remove("100000")
-print(salaries)
-print()
-print("Second highest salary")
-print(salaries[1])
-print()
-print("First 3 salaries")
-print(salaries[0:4])
-print()
-print("Total salaries count")
-print(len(salaries))
-print()
-print("Final salary list")
-print(salaries)
-print()
-print("^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^")
-print("               QUESTION NO. 7 MOVIE COLLECTION SYSTEM                ")
-print("vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv")
+print("---------------------------------------------------------------------")
+print("              QUESTION NO.3   GRADE CHECKING SYSTEM                  ")
+print("---------------------------------------------------------------------")
 print("")
 
-movies = ["Avatar", "Inception", "Joker", "Titanic", "Interstellar"]
+student = {
+    "name": "Zaviyan",
+    "age": 28,
+    "marks" : {
+        "english" : 50,
+        "math" : 80,
+        "science" : 60,
+        "computer" : 10
+    }
+}
+total_marks = student["marks"]["english"] + student["marks"]["math"] + student["marks"]["science"] + student["marks"]["computer"]
+average_marks = total_marks /  len(student["marks"])
+print("Percentage :",average_marks)
 
-print("First movie")
-print(movies[0])
+if(average_marks >= 80):
+    print("Grade A")
+elif(average_marks >= 70):
+    print("Grade B")
+elif(average_marks >= 60):
+    print("Grade C")
+else:
+    print("Grade : Failed")
+    
 print("")
-print("Last movie using negative indexing")
-print(movies[-1])
+print("---------------------------------------------------------------------")
+print("             QUESTION NO,4   ATTENDANCE MANAGEMENT SYSTEM            ")
+print("---------------------------------------------------------------------")
 print("")
-print("Replace Joker with Batman")
-movies[2] = "Batman"
-print(movies)
-print("")
-print("Add one new movie")
-movies.append("Avengers")
-print(movies)
-print()
-print("Insert one movie at index 3")
-movies.insert(3,"Shapit")
-print(movies)
-print()
-print("Remove Titanic")
-movies.remove("Titanic")
-print(movies)
-print()
-print("Remove last movie using pop()")
-movies.pop(-1)
-print(movies)
-print()
-print("First 4 movies")
-print(movies[0:4])
-print()
-print("Reverse movie list")
-movies.reverse()
-print(movies)
-print()
-print("Final updated movie collection")
-print(movies)
-print()
-print("^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^")
-print("                  QUESTION NO. 8 EXAM MARK ANALYSIS                  ")
-print("vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv")
-print()
+attendance = {
+    "classes" :{
+        "total_classes" : 90,
+        "attended_classes" : 85,
+    }
+}
 
-marks = [78, 45, 90, 66, 82]
+percentage = (attendance["classes"]["attended_classes"] / attendance["classes"]["total_classes"]) * 100
 
-print("Highest marks")
-print(marks[2])
-print()
-print("Lowest marks")
-print(marks[1])
-print()
-print("Sort marks")
-marks.sort()
-print(marks)
-print()
-print("Sort marks in descending order")
-marks.sort(reverse=True)
-print(marks)
-print()
-print("Add new marks")
-marks.append("98")
-print(marks)
-print()
-print("Remove failed marks using remove()")
-marks.remove(45)
-print(marks)
+if  (percentage < 75): 
+    print("Short Attendance")
+else:
+    print("Eligible For Exam")
+
 print("")
-print("Top 3 marks")
-marks = [int(x) for x in marks]
-marks.sort(reverse=True)
-print(marks[0:3])
-print()
-print("Last 2 marks")
-print(marks[-2:])
-print()
-print("Total subjects using len()")
-print(len(marks))
-print()
-print("Final marks list")
-print(marks)
-print("")
-print("^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^")
-print("              QUESTION NO. 9 WEBSITE VISITORS RECORD                 ")
-print("vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv") 
+print("---------------------------------------------------------------------")
+print("               QUESTION NO.5   FREE MANAGEMENT SYSTEM                ")
+print("---------------------------------------------------------------------")
 print("")
 
-visitors = ["Ali", "Sara", "Ahmed", "Zoha Khan", "Hira"]
+student = {
+    "name": "Zaviyan",
+    "fee paid": True,
+}
 
-print("First visitor")
-print(visitors[0])
+if student["fee paid"] == True :
+    print("Fee Cleared")
+
+elif student["fee paid"] == False :
+    print("Fee Pending")
+
+else :
+    print("Fee is not paid")
+
 print()
-print("Last visitor")
-print(visitors[-1])
+print("---------------------------------------------------------------------")
+print("             QUESTION NO.6   SKILLS MANAGEMENT SYSTEM                ")
+print("---------------------------------------------------------------------")
 print()
-print("Add one new visitor")
-visitors.append("Zain")
-print(visitors)
+student = {
+    "name" : "Zaviyan",
+    "skills" : ["Communication" , "Programming Language" , "AI Prompting"]
+} 
+
+student["skills"].append("Multitasking")
+student["skills"].remove("Multitasking")
+
+print("Updates Skill:", student["skills"])
+print("Total Skills:", len(student["skills"]))
+
+
 print()
-print("Insert one visitor at index 2")
-visitors.insert(2,"Ayaan")
-print(visitors)
+print("---------------------------------------------------------------------")
+print("             QUESTION NO.7   LOGIN AUTHENTICATION SYSTEM             ")
+print("---------------------------------------------------------------------")
 print()
-print("Remove Ahmed")
-visitors.remove("Ahmed")
-print(visitors)
-print("")
-print("Remove last visitor using pop()")
-visitors.pop(-1)
-print(visitors)
-print("")
-print("First 3 visitors")
-print(visitors[0:3])
-print("")
-print("Last 3 visitors")
-print(visitors[-3:])
-print("")
-print("Reverse visitors list")
-visitors.reverse()
-print(visitors)
-print("")
-print("Total visitors")
-print(visitors)
-print("")
-print("^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^")
-print("            QUESTION NO. 10 PROGRAMMING LANGUAGE SYSTEM              ")
-print("vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv")
+
+user_credentials = {
+    "username" : "Zaviyan",
+    "password" : "Print Python Work",
+}
+
+input_username = input("Enter Your Name : ")
+input_password = input("Enter Your Password : ")
+
+if input_username == user_credentials["username"] and input_password == user_credentials["password"]:
+    print("Login Successful")
+else:
+    print("Invalid Credentials")
+    
+print("")    
+print("---------------------------------------------------------------------")
+print("             QUESTION NO.8   ADDRESS MANAGEMENT SYSTEM               ")
+print("---------------------------------------------------------------------")
+print()
+
+data = {
+    "address": {
+        "area": "Block 16",
+        "street": 31,
+        "house_number": 67,
+    }
+}
+
+print("Complete Address:", data["address"])
+
+data["address"].update({"area": "Federal B"})
+data.update({"zip_code": 789})
+
+print()
+print("---------------------------------------------------------------------")
+print("              QUESTION NO.9   MULTIPLE STUDENT DATABASE              ")
+print("---------------------------------------------------------------------")
 print("")
 
-languages = ["Python", "JavaScript", "Java", "C++", "PHP"]
+students = {
+    "student1": {
+        "name": "Ali",
+        "city": "Karachi",
+        "marks": 85
+    },
+    "student2": {
+        "name": "Sana",
+        "city": "Lahore",
+        "marks": 92
+    }
+}
 
-print("First language")
-print(languages[0])
-print("")
-print("Last language using negative indexing")
-print(languages[-1])
-print('')
-print("Replace PHP with TypeScript")
-languages[-1] = "TypeScript"
-print("")
-print("Add Go")
-languages.append("Go")
-print(languages)
-print("")
-print("Insert Rust at index 2")
-languages.insert(2,"Rust")
-print(languages)
-print("")
-print("Remove Java")
-languages.remove("Java")
-print(languages)
-print("")
-print("First 4 languages")
-print(languages[0:4])
-print("")
-print("Last 2 languages")
-print(languages[-2:])
-print("")
-print("Sort languages alphabetically")
-languages.sort()
-print(languages)
-print("")
-print("Reverse list")
-languages.reverse()
-print(languages)
-print("")
-print("Final updated languages list")
-print(languages)
-print("")
+print("Student 1 Name:", students["student1"]["name"])
+
+print("Student 2 Marks:", students["student2"]["marks"])
+
+students["student1"]["city"] = "Islamabad"
+print("Updated Student 1 City:", students["student1"]["city"])
+
+print()
+print("---------------------------------------------------------------------")
+print("        QUESTION NO.10   FINAL STUDENT REPORT CARD SYSTEM            ")
+print("---------------------------------------------------------------------")
+print()
+
+students_db = {
+    "STD001": {
+        "profile": {"name": "Ali Khan", "age": 16},
+        "address": {"area": "Block 16", "street": "31", "city": "Karachi"},
+        "attendance": 88.5,  # Percentage
+        "fee_status": "Paid",
+        "skills": ["Python", "Data Analysis", "Public Speaking"],
+        "marks": {"Math": 85, "Science": 90, "English": 78}
+    },
+    "STD002": {
+        "profile": {"name": "Sana Ahmed", "age": 15},
+        "address": {"area": "Phase 6", "street": "5", "city": "Lahore"},
+        "attendance": 65.0,  # Percentage
+        "fee_status": "Unpaid",
+        "skills": ["Web Design", "Graphics", "Creative Writing"],
+        "marks": {"Math": 45, "Science": 52, "English": 58}
+    }
+}
+
+print("--- Welcome to the Student Report Card System ---")
+student_id = input("Enter Student ID (e.g., STD001, STD002): ").strip().upper()
+
+if student_id in students_db:
+    student = students_db[student_id]
+ 
+    marks_dict = student["marks"]
+    total_marks = sum(marks_dict.values())
+    total_subjects = len(marks_dict)
+    average_marks = total_marks / total_subjects
+
+    if average_marks >= 80:
+        grade = "A+"
+    elif average_marks >= 70:
+        grade = "A"
+    elif average_marks >= 60:
+        grade = "B"
+    elif average_marks >= 50:
+        grade = "C"
+    else:
+        grade = "Fail"
+  
+    if student["attendance"] < 75.0:
+        attendance_status = "⚠️ LOW ATTENDANCE WARNING"
+    else:
+        attendance_status = "Good"
+
+    print("\n" + "="*50)
+    print(f"           STUDENT REPORT CARD ({student_id})           ")
+    print("="*50)
+
+    print(f" Name:        {student['profile']['name']}")
+    print(f" Age:         {student['profile']['age']}")
+    print(f" Address:     {student['address']['area']}, Street {student['address']['street']}, {student['address']['city']}")
+    print("-" * 50)
+    
+    print(" SUBJECT MARKS:")
+    for subject, score in marks_dict.items():
+        print(f"   • {subject}: {score}")
+    print("-" * 50)
+    
+    print(f" Total Marks:  {total_marks} / {total_subjects * 100}")
+    print(f" Average:      {average_marks:.2f}%")
+    print(f" Final Grade:  {grade}")
+    print("-" * 50)
+    
+    print(f" Attendance:   {student['attendance']}% ({attendance_status})")
+    print(f" Fee Status:   {student['fee_status']}")
+
+    print(" Skills:       " + ", ".join(student["skills"]))
+    print("="*50)
+
+else:
+    print(f"\n❌ Error: Student ID '{student_id}' not found in the database.")
+
+print()
